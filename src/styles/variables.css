@@ -1,0 +1,64 @@
+:root {
+  /* === 漫画风配色 === */
+  --color-primary: #6C5CE7;
+  --color-primary-light: #a29bfe;
+  --color-secondary: #00CEC9;
+  --color-accent: #FD79A8;
+  --color-accent-light: #fab1d0;
+
+  /* 背景层次 */
+  --bg-deepest: #06060f;
+  --bg-deep: #0a0a1a;
+  --bg-dark: #0f0f23;
+  --bg-medium: #161631;
+  --bg-card: #1a1a3e;
+  --bg-card-hover: #222255;
+  --bg-light: #25255a;
+
+  /* 文字 */
+  --text-primary: #eaeaff;
+  --text-secondary: #a0a0cc;
+  --text-muted: #6a6a99;
+  --text-accent: #ffcefb;
+
+  /* 功能色 */
+  --color-success: #55efc4;
+  --color-warning: #ffeaa7;
+  --color-error: #ff6b6b;
+  --color-info: #74b9ff;
+
+  /* 漫画描边 */
+  --border-manga: 2.5px solid #2a2a5a;
+  --border-manga-light: 2px solid #3a3a6a;
+  --border-glow: 0 0 12px rgba(108, 92, 231, 0.3);
+
+  /* 圆角 */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* 间距 */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* 字体 */
+  --font-display: 'Fredoka One', 'Noto Sans SC', cursive;
+  --font-body: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* 动画 */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  /* 侧边栏宽度 */
+  --sidebar-width: 320px;
+  --sidebar-collapsed: 0px;
+  --topnav-height: 52px;
+  --controls-height: 80px;
+}
